@@ -11,33 +11,33 @@ import {
   SidebarMenuItem,
   SidebarHeader
 } from '@/components/ui/sidebar';
-import { home, dollar-sign, book, settings } from 'lucide-react';
+import { Home, DollarSign, Book, Settings } from 'lucide-react';
 
 const menuItems = [
   {
     title: "Dashboard",
     url: "/dashboard",
-    icon: home,
+    icon: Home,
   },
   {
     title: "Currency Converter",
     url: "/converter",
-    icon: dollar-sign,
+    icon: DollarSign,
   },
   {
     title: "Currency Rates",
     url: "/rates",
-    icon: dollar-sign,
+    icon: DollarSign,
   },
   {
     title: "Currency Chart",
     url: "/chart",
-    icon: dollar-sign,
+    icon: DollarSign,
   },
   {
     title: "About",
     url: "/about",
-    icon: book,
+    icon: Book,
   },
 ];
 

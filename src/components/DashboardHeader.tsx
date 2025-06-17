@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import { useAuth } from '@/contexts/AuthContext';
 import { useTheme } from '@/contexts/ThemeContext';
-import { log-out, settings } from 'lucide-react';
+import { LogOut, Settings } from 'lucide-react';
 import { toast } from '@/hooks/use-toast';
 
 const DashboardHeader: React.FC = () => {
@@ -53,7 +53,7 @@ const DashboardHeader: React.FC = () => {
             onClick={handleLogout}
             className="p-2"
           >
-            <log-out className="w-4 h-4" />
+            <LogOut className="w-4 h-4" />
           </Button>
         </div>
       </div>
