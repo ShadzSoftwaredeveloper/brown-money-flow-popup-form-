@@ -4,13 +4,13 @@ import { getAuth } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyB5ANZ_b7yCl83aXh5A8MOLmA9Wkb1nCGU",
-  authDomain: "ct-auth-c6471.firebaseapp.com",
-  projectId: "ct-auth-c6471",
-  storageBucket: "ct-auth-c6471.firebasestorage.app",
-  messagingSenderId: "406228783416",
-  appId: "1:406228783416:web:fa4a185221a435a20c71cd",
-  measurementId: "G-G3F5ZZNSWX"
+  // Add your Firebase config here
+  apiKey: "your-api-key",
+  authDomain: "your-auth-domain",
+  projectId: "your-project-id",
+  storageBucket: "your-storage-bucket",
+  messagingSenderId: "your-messaging-sender-id",
+  appId: "your-app-id"
 };
 
 const app = initializeApp(firebaseConfig);
