@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { 
   Sidebar, 
   SidebarContent, 
@@ -11,7 +12,7 @@ import {
   SidebarMenuItem,
   SidebarHeader
 } from '@/components/ui/sidebar';
-import { Home, DollarSign, Book, Settings } from 'lucide-react';
+import { Home, DollarSign, Book, TrendingUp } from 'lucide-react';
 
 const menuItems = [
   {
@@ -32,7 +33,7 @@ const menuItems = [
   {
     title: "Currency Chart",
     url: "/chart",
-    icon: DollarSign,
+    icon: TrendingUp,
   },
   {
     title: "About",
@@ -42,6 +43,8 @@ const menuItems = [
 ];
 
 const AppSidebar: React.FC = () => {
+  const location = useLocation();
+
   return (
     <Sidebar>
       <SidebarHeader className="p-4">
@@ -60,11 +63,11 @@ const AppSidebar: React.FC = () => {
             <SidebarMenu>
               {menuItems.map((item) => (
                 <SidebarMenuItem key={item.title}>
-                  <SidebarMenuButton asChild>
-                    <a href={item.url} className="flex items-center space-x-3">
+                  <SidebarMenuButton asChild isActive={location.pathname === item.url}>
+                    <Link to={item.url} className="flex items-center space-x-3">
                       <item.icon className="w-4 h-4" />
                       <span>{item.title}</span>
-                    </a>
+                    </Link>
                   </SidebarMenuButton>
                 </SidebarMenuItem>
               ))}

@@ -8,6 +8,10 @@ import { AuthProvider, useAuth } from "@/contexts/AuthContext";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import Landing from "./pages/Landing";
 import Dashboard from "./pages/Dashboard";
+import CurrencyConverter from "./pages/CurrencyConverter";
+import CurrencyRates from "./pages/CurrencyRates";
+import CurrencyChart from "./pages/CurrencyChart";
+import About from "./pages/About";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -33,6 +37,26 @@ const AppRoutes = () => {
       <Route path="/dashboard" element={
         <ProtectedRoute>
           <Dashboard />
+        </ProtectedRoute>
+      } />
+      <Route path="/converter" element={
+        <ProtectedRoute>
+          <CurrencyConverter />
+        </ProtectedRoute>
+      } />
+      <Route path="/rates" element={
+        <ProtectedRoute>
+          <CurrencyRates />
+        </ProtectedRoute>
+      } />
+      <Route path="/chart" element={
+        <ProtectedRoute>
+          <CurrencyChart />
+        </ProtectedRoute>
+      } />
+      <Route path="/about" element={
+        <ProtectedRoute>
+          <About />
         </ProtectedRoute>
       } />
       <Route path="*" element={<NotFound />} />
