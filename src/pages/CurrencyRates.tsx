@@ -4,6 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import DashboardLayout from '@/components/DashboardLayout';
 
 const CurrencyRates: React.FC = () => {
+  
   return (
     <DashboardLayout>
       <div className="space-y-6">

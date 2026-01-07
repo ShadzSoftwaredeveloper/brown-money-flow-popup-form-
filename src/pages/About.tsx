@@ -62,8 +62,8 @@ const About: React.FC = () => {
           </CardHeader>
           <CardContent>
             <div className="space-y-2">
-              <p><strong>Email:</strong> support@currencyexchange.com</p>
-              <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+              <p><strong>Email:</strong> mugerwashadrach@gmail.com</p>
+              <p><strong>Phone:</strong> (+256) 740397395</p>
               <p><strong>Address:</strong> 123 Finance Street, Money City, FC 12345</p>
             </div>
           </CardContent>
